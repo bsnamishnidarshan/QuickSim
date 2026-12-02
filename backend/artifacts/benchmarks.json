@@ -1,0 +1,35 @@
+{
+  "source": "run_benchmarks.py",
+  "results": [
+    {
+      "num_paths": 10000,
+      "naive_ms": 56039.33,
+      "naive_extrapolated": false,
+      "numba_ms": 280.5,
+      "speedup_x": 199.78,
+      "naive_breach_prob": 0.64438,
+      "numba_breach_prob": 0.64546,
+      "orders_simulated": 14500595
+    },
+    {
+      "num_paths": 100000,
+      "naive_ms": 559158.5,
+      "naive_extrapolated": true,
+      "numba_ms": 2850.98,
+      "speedup_x": 196.13,
+      "naive_breach_prob": 0.64438,
+      "numba_breach_prob": 0.64549,
+      "orders_simulated": 145009749
+    },
+    {
+      "num_paths": 500000,
+      "naive_ms": 2807624.0,
+      "naive_extrapolated": true,
+      "numba_ms": 14521.24,
+      "speedup_x": 193.35,
+      "naive_breach_prob": 0.64438,
+      "numba_breach_prob": 0.64526,
+      "orders_simulated": 724993224
+    }
+  ]
+}

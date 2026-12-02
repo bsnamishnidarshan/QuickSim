@@ -1,0 +1,227 @@
+{
+  "training": {
+    "model_name": "lgbm_isotonic_plus_pytorch_quantile",
+    "version": "v1-3840",
+    "num_samples": 3840,
+    "ece_before": 0.00856,
+    "ece_after": 0.00334,
+    "brier_before": 0.00114,
+    "brier_after": 0.001118,
+    "rmse_breach": 0.03344,
+    "pinball_loss": 0.13087,
+    "reliability_before": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "mean_predicted": 0.0414,
+        "mean_empirical": 0.0388,
+        "count": 202
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "mean_predicted": 0.1449,
+        "mean_empirical": 0.138,
+        "count": 119
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "mean_predicted": 0.2486,
+        "mean_empirical": 0.2325,
+        "count": 52
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "mean_predicted": 0.3554,
+        "mean_empirical": 0.3589,
+        "count": 42
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "mean_predicted": 0.4535,
+        "mean_empirical": 0.4728,
+        "count": 58
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "mean_predicted": 0.5455,
+        "mean_empirical": 0.5622,
+        "count": 49
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "mean_predicted": 0.6579,
+        "mean_empirical": 0.6764,
+        "count": 45
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "mean_predicted": 0.7507,
+        "mean_empirical": 0.7616,
+        "count": 65
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "mean_predicted": 0.8491,
+        "mean_empirical": 0.8554,
+        "count": 104
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "mean_predicted": 0.9203,
+        "mean_empirical": 0.9234,
+        "count": 32
+      }
+    ],
+    "reliability_after": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "mean_predicted": 0.0424,
+        "mean_empirical": 0.0431,
+        "count": 219
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "mean_predicted": 0.1478,
+        "mean_empirical": 0.1464,
+        "count": 107
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "mean_predicted": 0.2466,
+        "mean_empirical": 0.2394,
+        "count": 47
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "mean_predicted": 0.358,
+        "mean_empirical": 0.3589,
+        "count": 42
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "mean_predicted": 0.4612,
+        "mean_empirical": 0.4735,
+        "count": 59
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "mean_predicted": 0.556,
+        "mean_empirical": 0.5616,
+        "count": 46
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "mean_predicted": 0.6618,
+        "mean_empirical": 0.6742,
+        "count": 45
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "mean_predicted": 0.7519,
+        "mean_empirical": 0.7554,
+        "count": 63
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "mean_predicted": 0.8519,
+        "mean_empirical": 0.8512,
+        "count": 104
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "mean_predicted": 0.9209,
+        "mean_empirical": 0.9225,
+        "count": 36
+      }
+    ],
+    "mlflow_run_id": "c845010e3f754dbaaf4b2d6a79b45f83",
+    "model_dir": "artifacts\\models"
+  },
+  "milp_evaluations": [
+    {
+      "scenario": "uniform_moderate_peak",
+      "city": "bengaluru",
+      "solve_time_ms": 482.09,
+      "moved": 24,
+      "conserved": 277,
+      "before_breach_prob": 0.53105,
+      "after_breach_prob": 0.45679,
+      "sla_reduction_pct": 13.98,
+      "orders_saved_per_hr": 94.5
+    },
+    {
+      "scenario": "uniform_moderate_peak",
+      "city": "chennai",
+      "solve_time_ms": 860.33,
+      "moved": 24,
+      "conserved": 272,
+      "before_breach_prob": 0.51136,
+      "after_breach_prob": 0.44555,
+      "sla_reduction_pct": 12.87,
+      "orders_saved_per_hr": 82.57
+    },
+    {
+      "scenario": "uniform_moderate_peak",
+      "city": "mumbai",
+      "solve_time_ms": 1254.85,
+      "moved": 24,
+      "conserved": 276,
+      "before_breach_prob": 0.47308,
+      "after_breach_prob": 0.40717,
+      "sla_reduction_pct": 13.93,
+      "orders_saved_per_hr": 82.83
+    },
+    {
+      "scenario": "cbd_hotspot_peak",
+      "city": "bengaluru",
+      "solve_time_ms": 617.51,
+      "moved": 24,
+      "conserved": 277,
+      "before_breach_prob": 0.50878,
+      "after_breach_prob": 0.43529,
+      "sla_reduction_pct": 14.44,
+      "orders_saved_per_hr": 91.24
+    },
+    {
+      "scenario": "cbd_hotspot_peak",
+      "city": "chennai",
+      "solve_time_ms": 468.74,
+      "moved": 24,
+      "conserved": 272,
+      "before_breach_prob": 0.4811,
+      "after_breach_prob": 0.41627,
+      "sla_reduction_pct": 13.48,
+      "orders_saved_per_hr": 79.12
+    },
+    {
+      "scenario": "cbd_hotspot_peak",
+      "city": "mumbai",
+      "solve_time_ms": 321.79,
+      "moved": 24,
+      "conserved": 276,
+      "before_breach_prob": 0.44214,
+      "after_breach_prob": 0.36805,
+      "sla_reduction_pct": 16.76,
+      "orders_saved_per_hr": 90.99
+    }
+  ]
+}
